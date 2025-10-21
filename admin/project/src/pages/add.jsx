@@ -47,7 +47,7 @@ function Add({token}) {
      toast.success(response.data.message)
      } else {
       toast.error(response.data.message)
-     }
+     } 
 
     } catch (error) {
       console.error(error)
